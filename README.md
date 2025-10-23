@@ -1,5 +1,7 @@
 # Hackintosh, Gigabyte B650 AORUS ELITE V2, AMD Ryzen 9 7900 [12c/24t], MD Radeon RX 6650 XT [FakeID + ZERORPM Patch]
 
+<img width="2355" height="1393" alt="Portfolio" src="https://github.com/user-attachments/assets/11840921-7341-46f0-9634-bd6002fe3cb6" />
+
 # Basic Information
 
 **Latest working macOS**: macOS Sequoia (15.7.1)
